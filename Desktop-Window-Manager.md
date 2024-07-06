@@ -2,14 +2,14 @@ The Shivtanium DWM uses `set /p` for input. By default, it's started with an ope
 
 # Syntax
 > Note that the spaces between arguments are `<tab>`. In this way, you can input spaces into (for example) the Window Title.
-### Creating windows:
+### Creating windows
 ```¤CW	<ID>	<x>	<y>	<width>	<height>	<title>	[<theme>]```
 - `ID` - The window ID.
 - `x`, `y` - The window position on the console. Can be changed later.
 - `width`, `height` - The window size. Minimum size: `12`, `3`
 - `title` - The window title. (Note: Escape sequences in the title are not supported.)
 - `theme` - The window theme. Themes are pre-loaded on DWM load from the resource pack's `themes` folder.
-### Modifying windows:
+### Modifying windows
 ```¤MW	<ID>	<attribute>=<value>	<another attribute>=<value>	...```
 - `attribute` - A window attribute. Windows have a wide selection of attributes; Some examples might help:
 
@@ -18,3 +18,8 @@ The Shivtanium DWM uses `set /p` for input. By default, it's started with an ope
   - `o<n>` - Overlay on line `<n>`. Can be used for buttons & text inputs.
 
 Example: `¤MW	<ID>	l2=  Hello, world.` - Displays `  Hello, world.` on line 2. (The 2 spaces are for padding)
+### Controlling windows
+- ```¤FOCUS	<ID>``` - Focuses a window by it's ID.
+- ```¤CTRL	MINIMIZE	<ID>``` - Minimizes / hides a window by it's ID.
+- ```¤CTRL	RESTORE		<ID>``` - Restores / shows a window by it's ID.
+- ```¤CTRL	ORDER	<Order of windows>``` - Hides all windows and only displays the specified windows. Can be used to change the order of windows.
