@@ -9,3 +9,12 @@ The Shivtanium DWM uses `set /p` for input. By default, it's started with an ope
 - `width`, `height` - The window size. Minimum size: `12`, `3`
 - `title` - The window title. (Note: Escape sequences in the title are not supported.)
 - `theme` - The window theme. Themes are pre-loaded on DWM load from the resource pack's `themes` folder.
+### Modifying windows:
+```¤MW	<ID>	<attribute>=<value>	<another attribute>=<value>	...```
+- `attribute` - A window attribute. Windows have a wide selection of attributes; Some examples might help:
+
+  - `x`, `y` - The window position on the console.
+  - `l<n>` - Text on line `<n>`.
+  - `o<n>` - Overlay on line `<n>`. Can be used for buttons & text inputs.
+
+Example: `¤MW	<ID>	l2=  Hello, world.` - Displays `  Hello, world.` on line 2. (The 2 spaces are for padding)
