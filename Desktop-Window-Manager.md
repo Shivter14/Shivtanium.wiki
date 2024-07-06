@@ -1,4 +1,4 @@
-The Shivtanium DWM uses `set /p` for input. By default, it's started with an open file for input; Along with the Shivtanium Kernel being able to launch applications with set-up pipes, Anything printed to `stdout` in Shivtanium apps is redirected to DWM.
+The Shivtanium DWM uses `set /p` for input. By default, it's started with an open file for input; Along with the Shivtanium Kernel being able to launch applications with set-up pipes, Everything printed to `stdout` in Shivtanium apps is redirected to DWM.
 
 # Syntax
 > Note that the spaces between arguments are `<tab>`. In this way, you can input spaces into (for example) the Window Title.
@@ -23,3 +23,7 @@ Example: `¤MW	<ID>	l2=  Hello, world.` - Displays `  Hello, world.` on line 2. 
 - ```¤CTRL	MINIMIZE	<ID>``` - Minimizes / hides a window by it's ID.
 - ```¤CTRL	RESTORE		<ID>``` - Restores / shows a window by it's ID.
 - ```¤CTRL	ORDER	<Order of windows>``` - Hides all windows and only displays the specified windows. Can be used to change the order of windows.
+### Other features
+- ```¤CTRL	APPLYTHEME	<Theme ID>``` - Applies a loaded theme and changes the background if the theme has one. This doesn't change windows with a pre-specified theme.
+- ```¤CTRL	BSOD	<cause>	<message>``` - Shows a blue screen of death in the console and exits. Can be used for a crash handeler.
+- ```¤CTRL	PAUSE``` - Completely freezes DWM and ignores all input until the following message which also resumes it: ```¤CTRL	RESUME```
