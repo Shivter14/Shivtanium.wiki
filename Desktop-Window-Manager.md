@@ -3,12 +3,12 @@ The Shivtanium DWM uses `set /p` for input. By default, it's started with an ope
 # Syntax
 > Note that the spaces between arguments are `<tab>`. In this way, you can input spaces into (for example) the Window Title.
 ### Creating windows
-```¤CW	<ID>	<x>	<y>	<width>	<height>	<title>	[<theme>]```
+```¤CW	<ID>	<x>	<y>	<width>	<height>	<title>	[<themes>]```
 - `ID` - The window ID.
 - `x`, `y` - The window position on the console. Can be changed later.
 - `width`, `height` - The window size. Minimum size: `12`, `3`
 - `title` - The window title. (Note: Escape sequences in the title are not supported.)
-- `theme` - The window theme. Themes are pre-loaded on DWM load from the resource pack's `themes` folder.
+- `themes` - The window theme(s). Themes are pre-loaded on DWM load from the resource pack's `themes` folder. Multiple themes can be seperated by spaces. The reason why you would want more than 1 theme on a window is because there are special themes called "Thememods" which can disable the control UI, unfocused alternative colors, and more.
 ### Modifying windows
 ```¤MW	<ID>	<attribute>=<value>	<another attribute>=<value>	...```
 - `attribute` - A window attribute. Windows have a wide selection of attributes; Some examples might help:
