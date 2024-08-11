@@ -1,4 +1,4 @@
-# BXF - Batch Expanded Functions compiler
+### BXF - Batch Expanded Functions compiler
 This compiler can take functions defined with `#function <name>` and closed with `#end`, and copy them to anywhere where they're called with `@<name>`. This basically introduces functions without calling.
 There is also an import feature. Examples:
 - `#import test.bxf`
