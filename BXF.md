@@ -8,12 +8,12 @@ The imported functions will have a prefix of the file name. In this example: `te
 The imported functions will have a specified prefix. In this example: `something.<function>`
 The imported scripts/libraries can also import other scripts/libraries.
 
-## Limitations/disadvantages:
+## Limitations/disadvantages
 - You can't put functions into functions.
 - The function can't invoke itself.
 - The function can't invoke other functions of this kind. (They can still call normal functions)
 - The compiled batch file might be larger than normal batch files if it's invoking a large function multiple times.
-## Advantages:
+## Advantages
 - Invoking functions is instant. Comparable to the speed of Macros.
 - If the function is invoked outside of parentheses, it can freely use `%` enclosed variables.
 - Unlike Macros, they don't have a 8192 character limit.
