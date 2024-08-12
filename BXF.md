@@ -13,6 +13,7 @@ The imported scripts/libraries can also import other scripts/libraries.
 - The function can't invoke itself.
 - The function can't invoke other functions of this kind. (They can still call normal functions)
 - The compiled batch file might be larger than normal batch files if it's invoking a large function multiple times.
+- Compilation time can reach over 10 seconds when dealing with over 1000 lines or many imported libraries on a 3GHz processor. The compiler is single-threaded.
 ## Advantages
 - Invoking functions is instant. Comparable to the speed of Macros.
 - If the function is invoked outside of parentheses, it can freely use `%` enclosed variables.
