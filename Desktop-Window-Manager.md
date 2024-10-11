@@ -27,3 +27,4 @@ Example: `¤MW	<ID>	l2=  Hello, world.` - Displays `  Hello, world.` on line 2. 
 - ```¤CTRL	APPLYTHEME	<Theme ID>``` - Applies a loaded theme and changes the background if the theme has one. This doesn't change windows with a pre-specified theme.
 - ```¤CTRL	BSOD	<cause>	<message>``` - Shows a blue screen of death in the console and exits. Can be used for a crash handeler.
 - ```¤CTRL	PAUSE``` - Completely freezes DWM and ignores all input until the following message which also resumes it: ```¤CTRL	RESUME```
+- ```¤EXIT``` - Stops DWM
