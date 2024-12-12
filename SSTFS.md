@@ -1,3 +1,4 @@
+# SSTFS - A file system for the Shivtanium Interpreter
 An SSTFS file can contain applications, assets, and all kinds of stuff
 - Shivtanium Applications have the `.sst` extension
 - Sprites with normal ASCII art have the `.spr` extension
